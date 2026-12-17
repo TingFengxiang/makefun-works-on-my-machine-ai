@@ -5,7 +5,9 @@ on its own; the written bytes are unchanged from the first version.
 """
 from pathlib import Path
 
-LINES = ['It works on my machine because my machine has seen the undocumented setup, the lucky environment variable, and the README I wrote after it worked.']
+LINES = [
+    "It works on my machine because my machine has seen the undocumented setup, the lucky environment variable, and the README I wrote after it worked.",
+]
 
 
 def entry_text():
